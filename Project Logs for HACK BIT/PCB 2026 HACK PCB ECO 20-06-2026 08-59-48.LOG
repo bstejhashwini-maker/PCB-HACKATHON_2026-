@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=5V Pin=U7-11
+Removed Pin From Net: NetName=A2 Pin=U7-12
+Change Net Name : Old Net Name=A2 New Net Name=VSS
+Added Rule: Name=Schematic Supply Nets_1

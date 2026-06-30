@@ -1,0 +1,8 @@
+Removed Pin From Net: NetName=VSS Pin=P5-4
+Removed Pin From Net: NetName=VSS Pin=U4-12
+Removed Pin From Net: NetName=VSS Pin=U4-39
+Change Net Name : Old Net Name=VSS New Net Name=GND
+Added Pin To Net: NetName=NetP5_4 Pin=P5-4
+Added Pin To Net: NetName=NetP5_4 Pin=U4-39
+Added Net: Name=NetP5_4
+Added Rule: Name=Schematic Supply Nets

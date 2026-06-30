@@ -1,0 +1,12 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [HACK BIT.PrjPcb]
+   Generated File[PCB 2026 HACK.TXT]
+   Generated File[PCB 2026 HACK.LDP]
+   Generated File[PCB 2026 HACK.DRR]
+
+
+Files Generated   : 3
+Documents Printed : 0
+
+Finished Output Generation At 11:16:43 On 20-06-2026
